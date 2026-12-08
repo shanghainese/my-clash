@@ -130,8 +130,8 @@ proxy-groups:
 
 # 规则匹配
 rules:
-  - SRC-IP-CIDR,192.168.9.0/24,USA-ZZ,no-resolve
-  - SRC-IP-CIDR,100.64.0.0/10,USA-ZZ,no-resolve
+  - IP-CIDR,192.168.9.0/24,USA-ZZ,no-resolve
+  - IP-CIDR,100.64.0.0/10,USA-ZZ,no-resolve
   - DOMAIN-SUFFIX,myqnapcloud.com,DIRECT
   - DOMAIN-SUFFIX,appldnld.apple.com,DIRECT
   - DOMAIN-SUFFIX,phobos.apple.com,DIRECT
