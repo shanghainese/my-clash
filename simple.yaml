@@ -105,7 +105,7 @@ proxy-groups:
   - {name: PROXY, type: select, proxies: [AUTO, FALLBACK, SELECT, DIRECT]}
   
   # 2. 全局故障转移组
-  - {name: FALLBACK, type: fallback, include-all: true, exclude-filter: "(?i)^zz$", interval: 300}
+  - {name: FALLBACK, type: fallback, include-all: true, exclude-filter: "zz", interval: 300}
 
   # 3. 各业务代理组
   - {name: 📹 YouTube, type: select, proxies: [PROXY, AUTO, FALLBACK, SELECT, DIRECT]}
