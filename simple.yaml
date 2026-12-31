@@ -142,6 +142,11 @@ rules:
   - DOMAIN-SUFFIX,swquery.apple.com,DIRECT
   - DOMAIN-SUFFIX,swdownload.apple.com,DIRECT
   - DOMAIN-SUFFIX,qq.com,DIRECT
+  - DOMAIN-SUFFIX,shanghainese.uk,DIRECT
+  - DOMAIN-SUFFIX,14921004.xyz,DIRECT
+  - DOMAIN-SUFFIX,lslnyjq.uk,DIRECT
+  - DOMAIN-SUFFIX,528303.xyz,DIRECT
+  - DOMAIN-KEYWORD,tencent,DIRECT
   - DOMAIN-KEYWORD,tencent,DIRECT
   - DOMAIN-KEYWORD,zerotier,DIRECT
   - DOMAIN-SUFFIX,ximalaya.com,DIRECT
