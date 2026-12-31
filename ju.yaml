@@ -141,6 +141,10 @@ rules:
   - DOMAIN-SUFFIX,swquery.apple.com,DIRECT
   - DOMAIN-SUFFIX,swdownload.apple.com,DIRECT
   - DOMAIN-SUFFIX,qq.com,DIRECT
+  - DOMAIN-SUFFIX,shanghainese.uk,DIRECT
+  - DOMAIN-SUFFIX,14921004.xyz,DIRECT
+  - DOMAIN-SUFFIX,lslnyjq.uk,DIRECT
+  - DOMAIN-SUFFIX,528303.xyz,DIRECT
   - DOMAIN-KEYWORD,tencent,DIRECT
   - DOMAIN-SUFFIX,ximalaya.com,DIRECT
   - SRC-IP-CIDR,192.168.9.179/32,DIRECT,no-resolve
