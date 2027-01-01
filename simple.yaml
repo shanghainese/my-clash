@@ -132,6 +132,8 @@ proxy-groups:
 # 规则匹配
 rules:
   - DOMAIN-SUFFIX,myqnapcloud.com,DIRECT
+  - DOMAIN-SUFFIX,hangseng.com,PROXY
+  - DOMAIN-KEYWORD,citibank,PROXY
   - DOMAIN-SUFFIX,appldnld.apple.com,DIRECT
   - DOMAIN-SUFFIX,phobos.apple.com,DIRECT
   - DOMAIN-SUFFIX,updates-http.cdn-apple.com,DIRECT
